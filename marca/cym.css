@@ -1,0 +1,60 @@
+/* Ciencias y Mates · hoja de marca común
+   Cristina Ramos García · cienciasymates.com · CC BY-NC-SA 4.0
+   Se carga después del estilo propio de cada recurso. */
+
+@font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/inter-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/inter-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/plus-jakarta-sans-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/plus-jakarta-sans-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Exo 2";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/exo-2-latin-700-normal.woff2) format("woff2")}
+
+:root{
+  --fondo:#FFFFFF; --fondo-suave:#FAF7F5; --superficie:#FFFFFF; --linea:#E5E2DF;
+  --tinta:#0F172A; --tinta-media:#3A3A3A; --tinta-tenue:#5F6673;
+  --coral:#FF706F; --sobre-coral:#140609; --coral-texto:#C4162F; --coral-claro:#FFEDE6; --coral-borde:#FFC2B8;
+  --cian:#00E5FF; --cian-texto:#0B6E86; --violeta:#7C4DFF; --violeta-texto:#5B2FD6;
+  --verde:#16A34A; --verde-texto:#15803D; --ambar:#F59E0B; --ambar-texto:#A14A06; --error:#B42318;
+  --noche:#070A16; --estrella:#FFFFFF; --foco:#0B6E86;
+  --materia:var(--coral); --materia-texto:var(--coral-texto); --materia-claro:var(--coral-claro);
+  --f-titulo:"Plus Jakarta Sans",system-ui,sans-serif; --f-texto:"Inter",system-ui,sans-serif; --f-portada:"Exo 2","Plus Jakarta Sans",sans-serif;
+}
+.materia-fisica{--materia:var(--cian);--materia-texto:var(--cian-texto);--materia-claro:#E3F7FB}
+.materia-quimica{--materia:var(--violeta);--materia-texto:var(--violeta-texto);--materia-claro:#EFE9FF}
+.materia-biologia{--materia:var(--verde);--materia-texto:var(--verde-texto);--materia-claro:#E5F6EA}
+.materia-geologia{--materia:var(--ambar);--materia-texto:var(--ambar-texto);--materia-claro:#FDF1DC}
+
+body{font-family:var(--f-texto);color:var(--tinta);background:var(--fondo-suave)}
+h1,h2,h3,.cym-titulo{font-family:var(--f-titulo)}
+:focus-visible{outline:2px solid var(--foco);outline-offset:2px}
+
+/* Cabecera de noche */
+.cym-cabecera{position:relative;overflow:hidden;background:var(--noche);color:var(--estrella);padding:20px 20px 22px}
+.cym-cabecera::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.75;background-image:
+  radial-gradient(1.5px 1.5px at 8% 22%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 18% 70%,#fff 50%,transparent 51%),
+  radial-gradient(1px 1px at 27% 35%,#fff 50%,transparent 51%),radial-gradient(2px 2px at 41% 15%,#fff 50%,transparent 51%),
+  radial-gradient(1px 1px at 52% 80%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 63% 40%,#fff 50%,transparent 51%),
+  radial-gradient(1px 1px at 74% 12%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 83% 65%,#fff 50%,transparent 51%),
+  radial-gradient(1.5px 1.5px at 92% 30%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 97% 85%,#fff 50%,transparent 51%)}
+.cym-cabecera>*{position:relative}
+.cym-cab-in{max-width:768px;margin:0 auto;display:flex;gap:14px;align-items:center}
+.cym-logo{flex:none;width:44px;height:44px;color:var(--materia);display:block}
+.cym-logo svg{width:100%;height:100%;display:block}
+.cym-etq{font:700 12px/16px var(--f-texto);letter-spacing:.14em;text-transform:uppercase;color:var(--materia)}
+.cym-cabecera h1{font-family:var(--f-portada);font-weight:700;font-size:clamp(24px,5vw,34px);line-height:1.1;margin:4px 0 0;color:var(--estrella)}
+.cym-raya{width:48px;height:4px;border-radius:2px;background:var(--materia);margin-top:10px}
+.cym-cabecera p{font-size:14px;line-height:20px;color:#B4BBE0;margin-top:8px;opacity:1}
+
+/* Botones */
+.cym-btn,.cym-principal{font:600 15px/1 var(--f-texto);min-height:44px;padding:0 18px;border-radius:12px;cursor:pointer}
+.cym-principal{background:var(--coral);border:1px solid var(--coral);color:var(--sobre-coral)}
+.cym-principal:hover{filter:brightness(.95)}
+
+/* Pie */
+.cym-pie{max-width:768px;margin:32px auto 24px;padding:16px 16px 0;border-top:1px solid var(--linea);display:flex;gap:12px;align-items:center;font:400 14px/20px var(--f-texto);color:var(--tinta-tenue);text-align:left}
+.cym-pie .cym-logo{width:32px;height:32px;color:var(--tinta)}
+.cym-pie a{color:var(--coral-texto)}
+.cym-pie .cym-serie{display:block;margin-bottom:2px}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{.cym-cabecera{background:#fff;color:#000}.cym-cabecera::before{display:none}.cym-cabecera h1{color:#000}.cym-cabecera p{color:#333}}
