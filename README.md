@@ -12,11 +12,4 @@ Ejercicios y simulacros de los temas 1, 2 y 3: números reales, polinomios y fra
 
 [Modelo 001](simulacro_001.pdf) · [Soluciones](soluciones_001.pdf) · [96 ejercicios resueltos](banco_ejercicios.pdf)
 
-## Publicación
-
-Abre index.html para usar la copia local. Para publicar, sube el contenido de esta carpeta a la raíz de la rama main y selecciona Settings → Pages → Deploy from a branch → main → / (root).
-
-app.js elige una variante por apartado con una semilla numérica. banco.js contiene las preguntas con KaTeX 0.16.11 ya procesado y sus imágenes integradas para el PDF. Conserva el orden del banco y la correspondencia de las imágenes para mantener los códigos. La licencia de KaTeX está en LICENSE-KaTeX.txt.
-
-Consulta [ESTILO.md](ESTILO.md) para continuar la serie.
 
